@@ -1,3 +1,4 @@
+
 import pandas as pd
 import numpy as np
 
@@ -48,7 +49,7 @@ std_age = df['Age'].std()
 
 df['Z_score_Age'] = (df['Age'] - mean_age) / std_age
 
-df_no_outliers = df[np.abs(df['Z_score_Age']) &lt;= 3]
+df_no_outliers = df[np.abs(df['Z_score_Age']) <= 3]
 
 print("\nDataset after Eliminating Outliers (Z-Score Method for Age):")
 print(df_no_outliers)
